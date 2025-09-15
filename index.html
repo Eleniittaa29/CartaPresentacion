@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elena Grigoras - Carta de Presentación</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            background: #f8f9fa;
+            padding: 40px 20px;
+            color: #333;
+        }
+
+        .letter-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 60px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .letterhead {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e9ecef;
+            position: relative;
+        }
+
+        .dev-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #007bff, #6c5ce7);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+        }
+
+        .dev-icon svg {
+            width: 45px;
+            height: 45px;
+            fill: white;
+        }
+
+        .sender-name {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .sender-title {
+            font-size: 1.1em;
+            color: #6c757d;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .contact-line {
+            font-size: 0.95em;
+            color: #495057;
+            margin-bottom: 5px;
+        }
+
+        .contact-line a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .contact-line a:hover {
+            text-decoration: underline;
+        }
+
+        .letter-date {
+            text-align: right;
+            margin: 30px 0;
+            font-size: 0.95em;
+            color: #6c757d;
+        }
+
+        .recipient {
+            margin-bottom: 30px;
+            font-size: 0.95em;
+            color: #495057;
+        }
+
+        .salutation {
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .letter-body {
+            text-align: justify;
+            font-size: 1.05em;
+            line-height: 1.8;
+        }
+
+        .paragraph {
+            margin-bottom: 20px;
+            text-indent: 0;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .section-title {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .skills-list {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+
+        .skills-list li {
+            margin-bottom: 8px;
+            font-size: 1em;
+        }
+
+        .closing {
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+
+        .signature-block {
+            margin-top: 50px;
+            text-align: right;
+        }
+
+        .signature-line {
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .typed-name {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+
+        .position {
+            font-style: italic;
+            color: #6c757d;
+            font-size: 0.95em;
+        }
+
+        /* Elementos decorativos sutiles */
+        .letter-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #007bff, #6c5ce7);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 10px;
+            }
+            
+            .letter-container {
+                padding: 40px 30px;
+            }
+            
+            .sender-name {
+                font-size: 1.5em;
+            }
+            
+            .letter-body {
+                font-size: 1em;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .letter-container {
+                box-shadow: none;
+                border-radius: 0;
+                padding: 40px;
+            }
+            
+            .letter-container::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="letter-container">
+        <header class="letterhead">
+            <div class="dev-icon">
+                <svg viewBox="0 0 24 24">
+                    <path d="M9.4 16.6L4.8 12L9.4 7.4L8 6L2 12L8 18L9.4 16.6Z"/>
+                    <path d="M14.6 16.6L19.2 12L14.6 7.4L16 6L22 12L16 18L14.6 16.6Z"/>
+                    <path d="M11.5 20L12.5 20L16 4L15 4L11.5 20Z"/>
+                </svg>
+            </div>
+            <div class="sender-name">Elena Grigoras</div>
+            <div class="sender-title">Desarrolladora de Aplicaciones Web</div>
+            <div class="contact-line">📞 (+34) 658 587 338</div>
+            <div class="contact-line">🔗 <a href="https://eleniittaa29.github.io/CV/">eleniittaa29.github.io/CV/</a></div>            <div class="contact-line">✉️ <a href="mailto:elenaegr07@gmail.com">elenaegr07@gmail.com</a></div>
+        </header>
+
+        <div class="letter-date">
+            Madrid, 15 de septiembre de 2025
+        </div>
+
+        <div class="recipient">
+            <strong>A la atención de:</strong><br>
+            Departamento de Recursos Humanos<br>
+KRAMA
+</div>
+
+        <div class="salutation">
+            <strong>Estimados/as señores/as:</strong>
+        </div>
+
+        <div class="letter-body">
+            <div class="paragraph">
+                Me dirijo a ustedes para expresar mi interés en el puesto de <span class="highlight">Desarrolladora de Aplicaciones</span> en su empresa. Mi perfil combina formación especializada en desarrollo de software con experiencia práctica en marketing y publicidad, lo que me aporta una visión integral para crear aplicaciones que no solo sean técnicamente robustas, sino también orientadas a las necesidades reales del usuario y del negocio.
+            </div>
+
+            <div class="paragraph">
+                Durante mi trayectoria en <span class="highlight">Marketing y Publicidad</span>, he trabajado en una agencia de marketing digital, experiencia que me ha proporcionado habilidades muy valiosas para el desarrollo de aplicaciones: gestión de proyectos con metodologías ágiles y entrega por fases, estrategias digitales orientadas a resultados y métricas de éxito, atención al cliente y comprensión de necesidades del usuario final, análisis de datos y optimización basada en comportamiento de usuario, y trabajo multidisciplinar con equipos de diseño, desarrollo y producto.
+            </div>
+
+            <div class="paragraph">
+                Esta experiencia me permite desarrollar aplicaciones con una perspectiva comercial y centrada en el usuario, entendiendo tanto los aspectos técnicos como los objetivos de negocio.
+            </div>
+
+            <div class="paragraph">
+                He desarrollado un portafolio de aplicaciones web con proyectos que demuestran mi experiencia en el ciclo completo de desarrollo, trabajando con tecnologías como HTML5, CSS3 y JavaScript ES6+ para el frontend, bases de datos MySQL y SQL Server, y herramientas como Visual Studio y Git/GitHub para desarrollo y control de versiones.
+            </div>
+
+            <div class="paragraph">
+                Recientemente completé el <span class="highlight">Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Web</span>, donde desarrollé competencias sólidas en programación orientada a objetos, desarrollo de interfaces web dinámicas e interactivas, gestión de bases de datos y modelado de datos, despliegue y mantenimiento de aplicaciones web, y seguridad en aplicaciones con buenas prácticas de desarrollo.
+            </div>
+
+            <div class="paragraph">
+                Mi combinación de marketing y desarrollo me permite entender las necesidades del negocio y traducirlas a soluciones técnicas, crear aplicaciones basadas en análisis de comportamiento,optimizar aplicaciones considerando tanto rendimiento como conversión, y trabajar en equipos multidisciplinares aportando visión comercial al desarrollo.
+            </div>
+
+            <div class="paragraph">
+                Estoy entusiasmada por la oportunidad de aportar mi perspectiva al desarrollo de aplicaciones en su empresa. Mi experiencia en marketing y publicidad, combinada con mis competencias técnicas en desarrollo, me permite crear soluciones que no solo funcionan correctamente desde el punto de vista técnico, sino que también aportan valor comercial real y mejoran la experiencia del usuario final.
+            </div>
+
+            <div class="paragraph">
+                Adjunto mi currículum detallado para su consideración y quedo disponible para una entrevista personal donde pueda ampliar información sobre mi experiencia y proyectos.
+            </div>
+
+            <div class="closing">
+                Muchas gracias por su tiempo y consideración.
+            </div>
+        </div>
+
+        <div class="signature-block">
+            <div class="signature-line">Atentamente,</div>
+            <div class="typed-name">Elena Grigoras</div>
+            <div class="position">Desarrolladora de Aplicaciones Web</div>
+        </div>
+    </div>
+</body>
+</html>
